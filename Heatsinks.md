@@ -15,5 +15,5 @@ Another part of their purpose is to serve as a [Thermal Energy Storage](https://
 > [!NOTE]
 > The radiator module operates at 1000 K with System Heat. The part provides generous heat loop volume which is fine for any loop temperature.
 
-> [!WARNING]
+> [!CAUTION]
 > The radiator module will under-perform if it is activated while the part is on a loop whose temperature is below 1000 K.
