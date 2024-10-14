@@ -1,5 +1,5 @@
+# Batteries
 ![imgur](https://i.imgur.com/DFLcKYs.png)
-## Batteries
 
 Sterling Systems' batteries are quite overpowered. They assume that by the time kerbal society can send any interstellar crewed vessel they have done quite well to develop a battery chemistry with currently unreal specific energy and respectable specific power. The point of this battery suite is to defeat the need to either spam stock-ish flat battery platters or place procedural batteries.
 
