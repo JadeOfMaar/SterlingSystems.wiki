@@ -1,4 +1,4 @@
-## SULEU
+# SULEU
 ![imgur](https://i.imgur.com/K8rhDU6.png)
 **"Superb Use of Low-Enrichment Uranium"**
 
@@ -18,7 +18,7 @@ Sterling Systems provides an alternative baseline NTR for three reasons:
 | Stock NERV 1.25m | 3 t | 60 kN | 800 s | 185 s |
 
 
-## Gas Core
+# Gas Core
 ![imgur](https://i.imgur.com/bh3u3Di.png)
 
 Keeping the reactor fuel from melting is boring so we let it. But then we weren't satisfied so we even went beyond, and we vaporized it.
