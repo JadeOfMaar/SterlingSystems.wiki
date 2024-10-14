@@ -1,0 +1,3 @@
+![imgur](https://i.imgur.com/o91cx5V.png)
+
+Current provided diameters are 2.5m, 3.75m, 5m. Sterling Systems provides a family of drum tanks (with height variants) aimed at **very large** storage of mined resources and refined resources usually not associated with propulsion but with heavy industry. This is effectively the Ore tank suite. The white tanks are for most resources while the black tanks are for particularly dangerous resources such as anything extremely corrosive or highly radioactive.
