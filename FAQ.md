@@ -10,7 +10,7 @@ Hopefully it is. Below is a tall list of likely questions.
 
 ***
 
-> 2) How do I make more exotic materials like Fusion Pellets, Fissel Fuel, Liquid Deuterium and Antimatter? (ETC)  
+> 2) How do I make more exotic materials like Fusion Pellets, Fissile Fuel, Liquid Deuterium and Antimatter? (etc)  
 
 Not all of these materials are exotic, and most conversion recipes aren't available without Rational Resources Companion. To the ones that are available, find the specialty (of Sterling Systems' [refineries](https://github.com/JadeOfMaar/SterlingSystems/wiki/Basic-Utilities#circular-refineries)) that the material applies to, then pick the related part and find and equip the recipe onto it. (The parts use a converter slot feature from another mod and avoid PAW clutter.)
 - Fusion Pellets are made at the Sterling Titan Foundries.
