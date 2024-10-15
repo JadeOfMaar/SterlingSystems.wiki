@@ -95,4 +95,4 @@ You use them the same way you use any electric engine, however, instead of Elect
 - Attach one or more thermal nozzles to your craft.
 - Throttle limit them until they meet the desired TWR.
 - Do some math and figure out the required ThermalPower for that TWR. It should be as simple as `Throttle fraction x Rated ThermalPower demand x Count of this engine`
-- Attach one or more thermal reactors which produce more than the total amoutn of ThermalPower.
+- Attach one or more thermal reactors which produce more than the total amount of ThermalPower.
