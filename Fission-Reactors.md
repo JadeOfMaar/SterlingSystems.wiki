@@ -4,7 +4,7 @@
 Molten Salt Reactors are a type of [Gen IV reactor](https://en.wikipedia.org/wiki/Generation_IV_reactor) whose fuel can be pumped and replaced without needing to shutdown and get close to it (and in KSP: without needing the fancy functions of Near Future Electrical), and which is immune to meltdown events. It is set up as the ideal all-purpose nuclear reactor for these reasons.
 
 > [!NOTE]
-> These devices run at 1300 K with System Heat.
+> These devices run at 1100 K with System Heat.
 
 **Stats**
 
