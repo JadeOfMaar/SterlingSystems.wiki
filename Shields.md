@@ -1,4 +1,5 @@
 # Wrapper heatshields
+## Inline
 ![imgur](https://i.imgur.com/PFkGHEL.png)
 This mod provides an elementary set of wrapper heatshields for the bulkhead profiles shown. These shields have height variants and carry Ablator resource. The amount of which changes with the height option. Cockpit shields (only the two shown) are provided. No adapter heatshields are provided.
 
@@ -7,6 +8,14 @@ This mod provides an elementary set of wrapper heatshields for the bulkhead prof
 
 > [!TIP]
 > The Mk2 cockpit shield adds a node to the stock cockpit for perfect placement.
+
+## Adapters
+![imgur](https://i.imgur.com/VNRR0JA.png)
+![imgur](https://i.imgur.com/u0sFJWd.png)
+Two parts for adapter wrapper shields are provided. They feature stack nodes (and add these to the stock parts) for ease of attachment, and variants in order to fit them.
+
+> [!NOTE]
+> No options are provided for the Mk3-Mk2 adapter.
 
 # Giant shields
 ![imgur](https://i.imgur.com/5iXqiJr.png)
