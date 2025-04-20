@@ -14,8 +14,6 @@ This bundle features the classic Mars colonization fantasy large turbine and a l
 | Windmill 1 | 160 EC/s |
 | Solar Panel 1 | 126 / 270 EC/s |
 
-***
-
 ### Bundle 2
 ![imgur](https://i.imgur.com/dhc2sKp.png)
 This bundle features a turbofan-like large turbine which uses the Venturi effect which is effectively ram air effect with its own impelling component, and a solar panel meant for creating very long, low profile arrays as seen on solar farms.
@@ -25,9 +23,9 @@ This bundle features a turbofan-like large turbine which uses the Venturi effect
 | Windmill 2 | 480 EC/s |
 | Solar Panel 2 | 42 / 90 EC/s |
 
-***
-
 ## Solar thermal
+
+### Bowl
 ![imgur](https://i.imgur.com/dfvMKml.png)
 A [concentrating solar](https://en.wikipedia.org/wiki/Concentrated_solar_power) panel which includes its own generator and a very modest built-in thermal energy storage. Nominal charge rate is 0.76 ThP/s and it holds 400 ThP.
 
@@ -36,8 +34,7 @@ A [concentrating solar](https://en.wikipedia.org/wiki/Concentrated_solar_power) 
 | Low | 300 EC/s | 11.1 min |
 | High | 900 EC/s | 1.85 min |
 
-***
-
+### Tower
 ![imgur](https://i.imgur.com/FHwx4H6.png)
 The concentrating solar tower. It spans 120m and has arc size selections but it currently has no nodes for participating in a hex grid and it includes no generator. Nominal charge rate is 467.35 ThP/s and it holds 3080 ThP.
 
