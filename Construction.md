@@ -1,3 +1,4 @@
+# Spawn Points
 ![imgur](https://i.imgur.com/wNjahPG.png)
 This initial set of parts provides for ship building and recycling. They are designed to be both low profile (for ease of driving rovers on or off of them) and with optional tall, underground meshes to help them visually deal with steep slopes. 
 
@@ -18,3 +19,11 @@ A cluster of 3x 10m pads for vessels to land on. It is additionally a recycler.
 
 **Super Long Runway**  
 A tweakable single part runway, 25m wide and multiples of 50m long, up to 500m, and with inclination options of 0, 5, 10, 15, 20 degrees. Its struts pivot as well, per inclination selection, to maintain immersion.
+
+# Workshops
+
+# Circular Printeries
+![imgur](https://i.imgur.com/6gUkM1w.png)
+The printery suite is provided for any activity involving additive manufacture of parts and sub-components. Its services are, therefore:
+- **Sandcastle** high volume 3D printer. Can print parts with larger volumes and at modestly faster rates.
+- **Extraplanetary Launchpads** construction drone with higher unmanned productivity factor.
