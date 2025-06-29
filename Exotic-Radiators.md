@@ -20,3 +20,5 @@ These bulky things come in several heights and some have width variants to them,
 
 > [!NOTE]
 > These can meet the mightiest needs you may have and will save you from building great wings of Graphene.
+
+There is a 3rd party config for KSP Interstellar compatibility with these, available on [Pastebin](https://pastebin.com/VJb4h5Fz).
