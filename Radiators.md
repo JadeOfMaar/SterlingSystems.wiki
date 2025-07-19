@@ -1,13 +1,30 @@
-# Wrapper radiators
-Keeping high temperature internal components from melting themselves is a concern that players have had for a very long time. Moreso, having to do this for aircraft propelled by fancy electric or thermal engines from mods.
+Sterling Systems provides its own complete set of wrapper radiators for use on spaceplane bodies and other applications where cooling capacity is very much required while having large, fragile, draggy panels just doesn't work out. A complete and very generous set of Roll-Out Array Radiators "ROAR" is also provided, rather than any set of panels and boards.
+
+With respect to *System Heat*, all radiators in this mod respect the Stefan-Boltzmann Law where radiative capacity doesn't scale linearly but scales with the 4th power of the loop temperature. This keeps low temperature radiators relevant and keeps high temperature radiators from being used in their place for more capacity, but also, this causes radiators to perform exponentially worse if they run colder than their design temperature.
+
 
 > [!NOTE]
 > All wrapper parts are drag-less.
 
-## Ammonia Cycle
-![imgur](https://i.imgur.com/qFlbbn7.png)
 
-Sterling Systems provides this set of alternative baseline radiators for devices that operate at temperatures between boiling water and liquid Hydrogen. These radiators (at 350 K with System Heat) are compared against the stock folding radiators (at 400 K).
+## Copper Roll-Out
+![imgur](https://i.imgur.com/s06RB86.png)
+These radiators have two temperature options, 350 K (Ammonia cycle) for use with cryofuel storage or life support and 650 K (Water or NaK cycle) for ISRU processes (most of which may actually operate at 500 K, meaning these radiators will underperform there and you might need an extra array for the required cooling power). Part of the point of this suite is to easily provide adequate cooling for troublesome parts that produce lots of low grade heat such as the PK-50 'Nova' Antimatter Facility (10 MW at 500 K) from Far Future Technologies.
+
+| Profile | Radiative Power (350 K) | Radiative Power (650 K) | Radiative Area |
+| -- | -- | -- | -- |
+| Size 0 (1x) | 97 kW | 413 kW | 4.86 m² |
+| Size 0 (2x) | 194 kW | 826 kW | 9.72 m² |
+| Size 0 (4x) | 389 kW | 1.65 MW | 19.44 m² |
+| Stock TCS Large | 250 kW | N/A | 70 m² |
+| Size 1 (1x) | 50 kW | 2.12 MW | 25 m² |
+| Size 1 (2x) | 1 MW | 4.25 MW | 50 m² |
+| Size 1 (4x) | 2 MW | 8.5 MW | 100 m² |
+
+
+## Copper Wrapper
+![imgur](https://i.imgur.com/qFlbbn7.png)
+Unlike the roll-out, these do not have temperature options, only height options, so they miss out on being very adequate for cooling most ISRU systems. This might change later on, but, no promises.
 
 | Profile | Radiative Power (Min) | Radiative Power (Max) | Radiative Area (Min) | Radiative Area (Max) |
 | -- | -- | -- | -- | -- |
@@ -23,13 +40,26 @@ Sterling Systems provides this set of alternative baseline radiators for devices
 | -- | -- | -- | -- |
 | Small | 50 kW | 12.5 kW | 4.5 m² |
 | Medium | 250 kW | 50 kW | 22.5 m² |
-| Large | 1 MW | 250 kW | 110 m² |
+| Large | 1 MW | 250 kW | 70 m² |
 
 
-## Metal Cycle
+## Titanium Roll-Out
+![imgur](https://i.imgur.com/F7DS4Rz.png)
+These radiators run on molten Tin cycle (1100 K) for devices that operate at temperatures that would melt most household things. Nuclear thermal devices tend to be very well taken care of here.
+
+| Profile | Radiative Power (1100 K) | Radiative Area |
+| -- | -- | -- |
+| Size 0 (1x) | 1.13 MW | 4.86 m² |
+| Size 0 (2x) | 2.26 MW | 9.72 m² |
+| Size 0 (4x) | 4.51 MW | 19.44 m² |
+| Size 1 (1x) | 5.8 MW | 25 m² |
+| Size 1 (2x) | 11.6 MW | 50 m² |
+| Size 1 (4x) | 23.2 MW | 100 m² |
+
+
+## Titanium Wrapper
 ![imgur](https://i.imgur.com/vuMrpN1.png)
 
-Sterling Systems provides this set of molten metal cycle radiators for devices that operate at temperatures that would melt most household things. Nuclear thermal devices tend to be very well taken care of here. (These radiators work at 1000 K with System Heat.)
 
 | Profile | Radiative Power (Min) | Radiative Power (Max) | Radiative Area (Min) | Radiative Area (Max) |
 | -- | -- | -- | -- | -- |
@@ -42,10 +72,23 @@ Sterling Systems provides this set of molten metal cycle radiators for devices t
 | 5m | 540 kW | 2.16 MW | 10.2 m² | 40.8 m² |
 
 
-## Graphene
-![imgur](https://i.imgur.com/JBMZMBI.png)
+## Graphene Roll-Out
+![imgur](https://i.imgur.com/rSUpcq6.png)
+These radiators run on Argon cycle and provide cooling for the majority of super hot things, starting with gas core nukes and entry-level fusion.
 
-Sterling Systems provides this set of radiators for devices that operate at temperatures that make lava look like water. Fusion reactors and beyond tend to require these. (These radiators work at 1300 K with System Heat.)
+| Profile | Radiative Power (1300 K) | Radiative Area |
+| -- | -- | -- |
+| Size 0 (1x) | 1.94 MW | 4.86 m² |
+| Size 0 (2x) | 3.89 MW | 9.72 m² |
+| Size 0 (4x) | 7.78 MW | 19.44 m² |
+| Size 1 (1x) | 10 MW | 25 m² |
+| Size 1 (2x) | 20 MW | 50 m² |
+| Size 1 (4x) | 40 MW | 100 m² |
+
+
+## Graphene Wrapper
+![imgur](https://i.imgur.com/JBMZMBI.png)
+Image is outdated. These have been re-textured.
 
 | Profile | Radiative Power (Min) | Radiative Power (Max) | Radiative Area (Min) | Radiative Area (Max) |
 | -- | -- | -- | -- | -- |
