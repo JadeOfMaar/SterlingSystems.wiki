@@ -10,10 +10,10 @@ Molten Salt Reactors are a type of [Gen IV reactor](https://en.wikipedia.org/wik
 
 | Profile | Dry Mass | Output Power | Waste Heat |
 | -- | -- | -- | -- |
-| 0.625m | 2.05 t | 19 ThP | 26 kW |
-| 1.25m | 5.2 t | 124 ThP | 65 kW |
-| 2.5m | 11.4 t | 677 ThP | 143 kW |
-| 3.75m | 27.73 t | 1647 ThP | 347 kW |
+| 0.625m | 2.8 t | 26 ThP | 13 kW |
+| 1.25m | 5.2 t | 130 ThP | 65 kW |
+| 2.5m | 9.2 t | 715 ThP | 358 kW |
+| 3.75m | 12.3 t | 1690 ThP | 845 kW |
 
 # Pebble Bed
 ![imgur](https://i.imgur.com/VvrZM7q.png)
@@ -27,6 +27,6 @@ Pebble Bed Reactors are a type of Gen IV reactor whose fuel can be pumped with s
 
 | Profile | Dry Mass | Output Power | Waste Heat |
 | -- | -- | -- | -- |
-| 1.25m | 10.2 t | 1015 ThP | 510 kW |
-| 2.5m | 25.65 t | 8931 ThP | 1.28 MW |
-| 3.75m | 126.94 t | 44208 ThP | 6.35 MW |
+| 1.25m | 10.2 t | 1020 ThP | 510 kW |
+| 2.5m | 21 t | 9175 ThP | 4.6 MW |
+| 3.75m | 35.8 t | 44857 ThP | 22.4 MW |
