@@ -20,6 +20,10 @@ A cluster of 3x 10m pads for vessels to land on. It is additionally a recycler.
 **Super Long Runway**  
 A tweakable single part runway, 25m wide and multiples of 50m long, up to 500m, and with inclination options of 0, 5, 10, 15, 20 degrees. Its struts pivot as well, per inclination selection, to maintain immersion.
 
+## Inline Pads
+![imgur](https://i.imgur.com/idX0svm.png)
+These low profile spawner pads (in 1.25m, 2.5m, 3.75m, 5m) are provided for either placement on the top of the stack of an orbiting vessel or under one of the circular printeries. They include an animation toggle for offsetting the spawn transform away by a short distance as a complement to their placement under these printeries. They also receive the recycler / shipbreaker functions from EL and Sandcastle.
+
 # Workshops
 
 ## Circular Printeries
