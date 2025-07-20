@@ -24,14 +24,18 @@ Examples of capacity:
 
 # Nuclear Electric
 
-![imgur](https://i.imgur.com/8eHmjRp.png)
+![imgur](https://i.imgur.com/BUHIZ8c.png)
 
-Sterling Systems provides these as a solution to intermediate (and somewhat exotic) RTG and for the same use cases as with the advanced RTGs and the KerboPower reactor inthe  Near Future Electrical mod. These are respectively, a [Subcritical Multiplier](https://en.wikipedia.org/wiki/Subcritical_reactor) and a [KRUSTY](https://en.wikipedia.org/wiki/Kilopower). Both are less than 1.25m wide and are for very small applications.
+Sterling Systems provides these as a solution to intermediate (and somewhat exotic) RTG and for the same use cases as with the advanced RTGs and the KerboPower reactor in the Near Future Electrical mod. These are respectively, a [Subcritical Multiplier](https://en.wikipedia.org/wiki/Subcritical_reactor) and a [KRUSTY](https://en.wikipedia.org/wiki/Kilopower). Both are less than 1.25m wide and are for very small applications. There is also the set of [betavoltaic](https://en.wikipedia.org/wiki/Betavoltaic_device) devices which literally are not RTGs but serve just like them and offer much longer operational time (assuming a radioactive decay mod is installed) than an RTG in exchange for much less power output per volume.
 
 | Item | Profile | Dry Mass | Power | Stoppable¹ | Fueled² |
 | -- | -- | -- | -- | -- | -- |
-| Sterling SCM | 0.625m | 1.1 t | 27 EC/s | No | Yes |
-| Sterling KLUSTR | 1.15m³ | 1.44 t | 13.5 EC/s | Yes | Yes |
+|  SCM | 0.625m | 1.1 t | 27 EC/s | No | Yes |
+| KLUSTR | 1.15m³ | 1.44 t | 13.5 EC/s | Yes | Yes |
+| bVolt (1x) | 0.625m | 0.04 t | 0.125 EC/s | No | No |
+| bVolt (3x) | 0.625m | 0.11 t | 0.375 EC/s | No | No |
+| bVolt (6x) | 0.625m | 0.23 t | 0.75 EC/s | No | No |
+| bVolt (12x) | 0.625m | 0.46 t | 1.5 EC/s | No | No |
 | | | | | | |
 | Stock RTG | < 0.625m | 0.08 t | 0.75 EC/s | No | No |
 
