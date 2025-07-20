@@ -11,9 +11,9 @@ Sterling Systems provides an alternative baseline NTR for three reasons:
 
 | Item | Mass | Thrust | Isp Vac | Isp ASL |
 | -- | -- | -- | -- | -- |
-| Sterling SULEU 0.625m | 1.45 t | 136 kN | 930 s | 232.5 s |
-| Sterling SULEU 1.25m | 3.2 t | 300 kN | 930 s | 232.5 s |
-| Sterling SULEU 1.875m | 7.2 t | 675 kN | 930 s | 232.5 s |
+| Sterling SULEU 0.625m | 1.38 t | 136 kN | 930 s | 232.5 s |
+| Sterling SULEU 1.25m | 3.12 t | 300 kN | 930 s | 232.5 s |
+| Sterling SULEU 1.875m | 5.9 t | 675 kN | 930 s | 232.5 s |
 | | | | | |
 | Stock NERV 1.25m | 3 t | 60 kN | 800 s | 185 s |
 
@@ -27,5 +27,5 @@ Keeping the reactor fuel from melting is boring so we let it. But then we weren'
 
 | Item | Mass | Thrust | Isp Vac | Isp ASL |
 | -- | -- | -- | -- | -- |
-| Sterling IPE-GC "Slim" (Closed Cycle) | 30 t | 2100 kN | 2080 s | 520 s |
-| Sterling IPE-GC "Tiny" (Open Cycle) | 24 t | 3000 kN | 5097 s | 1270 s |
+| Sterling IPE-GC "Slim" (Closed Cycle) | 22 t | 2100 kN | 2080 s | 520 s |
+| Sterling IPE-GC "Tiny" (Open Cycle) | 29.2 t | 3000 kN | 5097 s | 1270 s |
