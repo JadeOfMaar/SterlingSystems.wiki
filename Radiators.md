@@ -16,10 +16,11 @@ These radiators have two temperature options, 350 K (Ammonia cycle) for use with
 | Size 0 (1x) | 97 kW | 413 kW | 4.86 m² |
 | Size 0 (2x) | 194 kW | 826 kW | 9.72 m² |
 | Size 0 (4x) | 389 kW | 1.65 MW | 19.44 m² |
-| Stock TCS Large | 250 kW | N/A | 70 m² |
-| Size 1 (1x) | 50 kW | 2.12 MW | 25 m² |
+| Size 1 (1x) | 500 kW | 2.12 MW | 25 m² |
 | Size 1 (2x) | 1 MW | 4.25 MW | 50 m² |
 | Size 1 (4x) | 2 MW | 8.5 MW | 100 m² |
+| | | | |
+| Stock TCS Large | 250 kW | N/A | 70 m² |
 
 
 ## Copper Wrapper
