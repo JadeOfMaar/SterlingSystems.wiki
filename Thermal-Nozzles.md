@@ -12,9 +12,9 @@ How these are approached in engineering is: Normally, if we need more thrust we 
 
 | Item | Mass | Thrust | Power demand¹ | Isp Vac | Isp ASL |
 | -- | -- | -- | -- | -- | -- |
-| Sterling TN-DL 0.625m | 0.9 t | 600 kN | 757 ThP/s | 970 s | 824.5 s |
+| Sterling TN-DL 0.625m | 1.1 t | 600 kN | 757 ThP/s | 970 s | 824.5 s |
 | Sterling TN-DL 1.25m | 2.4 t | 2400 kN | 3028 ThP/s | 970 s | 824.5 s |
-| Sterling TN-DL 2.5m | 6.79 t | 3600 kN | 4156 ThP/s | 1060 s | 824.5 s |
+| Sterling TN-DL 2.5m | 6.8 t | 3600 kN | 4156 ThP/s | 1060 s | 824.5 s |
 
 **Notes**
 - [1] Power demand will vary per propellant choice and throttle limit.
