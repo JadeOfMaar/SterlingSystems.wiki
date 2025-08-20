@@ -100,3 +100,15 @@ Image is outdated. These have been re-textured.
 | 2.5m | 1 MW | 4 MW | 5.2 m² | 20.8 m² |
 | 3.75m | 1.25 MW | 5 MW | 7.7 m² | 30.8 m² |
 | 5m | 1.5 MW | 6 MW | 10.2 m² | 40.8 m² |
+
+
+## Graphene Boards
+![imgur](https://i.imgur.com/fUKLhYw.png)
+Made on request following a very nice trailer for a planet mod. These (and larger compound board pieces made from these) allow for building radiator wings that glow very brightly, are much more capable than the ones in the Heat Control mod, and help a lot to save on part count.
+
+| Shape, Height | Radiative Power (Min) | Radiative Power (Max) | Radiative Area (Min) | Radiative Area (Max) |
+| -- | -- | -- | -- | -- |
+| Rectangle, 12m | 9.6 MW | 230.4 MW | 24 m² | 576 m² |
+| Rectangle, 36m | 86.4 MW | 2.07 GW | 216 m² | 5184 m² |
+| Triangle, 12m | 4.8 MW | 14.4 MW | 12 m² | 36 m² |
+| Triangle, 36m | 43.2 MW | 129.6 MW | 108 m² | 324 m² |
